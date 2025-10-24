@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pangg Official - Pemulihan Akun WhatsApp & Produk Lainnya</title>
+  <style>
+    body {font-family: 'Poppins', sans-serif;background: #eaeaea;margin: 0;padding: 20px;text-align: center;}
+    h2 { margin-bottom: 15px; }
+
+    /* Profil */
+    .profile { text-align: center; margin-bottom: 30px; }
+    .profile img {width: 120px; height: 120px; object-fit: cover;border-radius: 50%; border: 4px solid #d204ab;}
+    .profile h3 { margin-top: 10px; font-size: 25px; }
+    .profile p { color: #666; font-size: 14px; max-width: 300px; margin: 5px auto 0; }
+
+    /* Marketplace */
+    .marketplace { display: flex; overflow-x: auto; gap: 15px; padding: 10px; scroll-behavior: smooth; }
+    .marketplace::-webkit-scrollbar { display: none; }
+    .product {min-width: 200px; background: white; border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);overflow: hidden; flex-shrink: 0; cursor: pointer;}
+    .product img { width: 100%; height: 150px; object-fit: cover; }
+    .product-info { padding: 10px; }
+    .product-info h3 { margin: 0; font-size: 16px; }
+    .price { color: #393939; font-weight: bold; margin: 5px 0; }
+    .btn {display: inline-block; background: #ff2222; color: white; padding: 8px 15px;text-decoration: none; border-radius: 8px; font-size: 14px; margin-top: 5px;transition: background 0.2s;}
+    .btn:hover { background: #9e9e9e; }
+    .btn-secondary { background:#28a745; }
+    .btn-secondary:hover { background:#9e9e9e; }
+
+    /* Modal */
+    .modal {display: none; position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%;
+      background: rgba(0,0,0,0.6); justify-content: center; align-items: center;opacity: 0; transition: opacity 0.3s ease;}
+    .modal.show { display: flex; opacity: 1; }
+    .modal-content {background: #1f1f1f; color: #fff; padding: 20px; border-radius: 15px; max-width: 400px; width: 90%;
+      text-align: left; position: relative; transform: translateY(50px); transition: transform 0.3s ease;}
+    .modal.show .modal-content { transform: translateY(0); }
+    .modal-content h2 { color: #ffffff; text-align: center; }
+    .modal-content img { width: 100%; border-radius: 10px; margin-bottom: 15px; }
+    .close-btn {position: absolute; top: 10px; right: 15px; font-size: 24px; font-weight: bold; color: #fff; cursor: pointer;}
+    .close-btn:hover { color: red; }
+    .quantity-control { display: flex; justify-content: center; align-items: center; gap: 10px; margin: 10px 0; }
+    .quantity-control button {width: 30px; height: 30px; border: none; border-radius: 50%; background: #007bff; color: white; font-size: 18px;cursor: pointer;}
+    .quantity-control span { font-size: 18px; min-width: 20px; display: inline-block; }
+    input[type="text"] {width: 100%; padding: 8px; margin: 10px 0; border-radius: 8px; border: 1px solid #555; background:#2b2b2b; color:#fff;font-size: 14px;}
+    .coupon-area { display:flex; gap:5px; margin:10px 0; }
+    .coupon-area input { flex:1; }
+    .coupon-area button { background:#28a745; }
+    .price-info p { margin:4px 0; }
+    .wa-btn { display:block; width:100%; text-align:center; background:#28a745; padding:10px; color:#fff; font-weight:bold; border-radius:8px; text-decoration:none; }
+    .wa-btn:hover { background:#1e7e34; }
+
+    /* Mode detail */
+    #detailSection {font-size:14px;color:#ccc;margin-bottom:10px;line-height:1.5;}
+  </style>
+</head>
+<body>
+
+  <!-- Profil -->
+  <div class="profile">
+    <img src="https://g.top4top.io/p_3584u5ggo0.jpg" alt="PanggOfficialProfil">
+    <h3>𝗣𝗔𝗡𝗚𝗚 𝗢𝗙𝗙𝗜𝗖𝗜𝗔𝗟</h3>
+    <p>Menyediakan berbagai solusi dan jasa untuk Anda. Kini Anda Telah Berada Pada Website toko online dengan layanan Cepat, Aman, Dan Berkualitas dengan harga terjangkau yang pastinya bergaransi.</p>
+  </div>
+
+  <!-- Produk -->
+  <h2>LIST JASA UNBAND WHATSAPP</h2>
+  <div class="marketplace" id="marketplace1">
+    <div class="product" data-name="UNBAND WA OPSI SPAM" data-price="15000" data-img="https://j.top4top.io/p_3584xf3bb0.jpg" data-desc="Penyedia jasa unbanned akun WhatsApp yang terkena blokir SPAM dengan proses pemulihan 1-10 menit, Perlu di ingatkan untuk ke semua opsi unbanned sudah gratis mendapatkan cara private pengamanan akun WhatsApp agar tidak mudah terkena pemblokiran lagi.">
+      <img src="https://j.top4top.io/p_3584xf3bb0.jpg" alt="UnbandWaSpam">
+      <div class="product-info">
+        <h3>UNBAND WA OPSI SPAM</h3>
+        <div class="price">𝗥𝗽𝟭𝟱.𝟬𝟬𝟬</div>
+        <button class="btn detail-btn">Detail Produk</button>
+        <button class="btn btn-secondary buy-btn">Pesan Sekarang</button>
+      </div>
+    </div>
+    <div class="product" data-name="UNBAND WA OPSI PERMANENT" data-price="20000" data-img="https://j.top4top.io/p_3584xf3bb0.jpg" data-desc="Penyedia jasa unbanned akun WhatsApp yang terkena blokir PERMANENT dengan proses pemulihan 1-20 menit, Perlu di ingatkan untuk ke semua opsi unbanned sudah gratis mendapatkan cara private pengamanan akun WhatsApp agar tidak mudah terkena pemblokiran lagi.">
+      <img src="https://j.top4top.io/p_3584xf3bb0.jpg" alt="UnbandWaPermanent">
+      <div class="product-info">
+        <h3>UNBAND WA OPSI PERMANENT</h3>
+        <div class="price">𝗥𝗽𝟮𝟬.𝟬𝟬𝟬</div>
+        <button class="btn detail-btn">Detail Produk</button>
+        <button class="btn btn-secondary buy-btn">Pesan Sekarang</button>
+      </div>
+    </div>
+    <div class="product" data-name="UNBAND WA OPSI HARD" data-price="30000" data-img="https://j.top4top.io/p_3584xf3bb0.jpg" data-desc="Penyedia jasa unbanned akun WhatsApp yang terkena blokir PERMANENT HARD dengan proses pemulihan 1-2 jam, Perlu di ingatkan untuk ke semua opsi unbanned sudah gratis mendapatkan cara private pengamanan akun WhatsApp agar tidak mudah terkena pemblokiran lagi.">
+      <img src="https://j.top4top.io/p_3584xf3bb0.jpg" alt="UnbandWaHard">
+      <div class="product-info">
+        <h3>UNBAND WA OPSI HARD</h3>
+        <div class="price">𝗥𝗽𝟯𝟬.𝟬𝟬𝟬</div>
+        <button class="btn detail-btn">Detail Produk</button>
+        <button class="btn btn-secondary buy-btn">Pesan Sekarang</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Produk1 -->
+  <h2>LIST MURID UNBAND WHATSAPP</h2>
+  <div class="marketplace" id="marketplace1">
+    <div class="product" data-name="MURID UNBAND WA 1 BULAN" data-price="15000" data-img="https://e.top4top.io/p_3584qr5yo0.jpg" data-desc="Murid unbanned WhatsApp dengan akses waktu 1 bulan, Full pengajaran cara unbanned WhatsApp dari mulai opsi spam sampai permanent dengan pengajaran berbentuk video dan penjelasan lengkap, Jika ingin melihat semua keuntungan dari murid unband bisa langsung minta ke Admin.">
+      <img src="https://e.top4top.io/p_3584qr5yo0.jpg" alt="MuridUnband1Bulan">
+      <div class="product-info">
+        <h3>MURID UNBAND WA 1 BULAN</h3>
+        <div class="price">𝗥𝗽𝟭𝟱.𝟬𝟬𝟬</div>
+        <button class="btn detail-btn">Detail Produk</button>
+        <button class="btn btn-secondary buy-btn">Pesan Sekarang</button>
+      </div>
+    </div>
+    <div class="product" data-name="MURID UNBAND WA 2 BULAN" data-price="25000" data-img="https://e.top4top.io/p_3584qr5yo0.jpg" data-desc="Murid unbanned WhatsApp dengan akses waktu 2 bulan, Full pengajaran cara unbanned WhatsApp dari mulai opsi spam sampai permanent dengan pengajaran berbentuk video dan penjelasan lengkap, Jika ingin melihat semua keuntungan dari murid unband bisa langsung minta ke Admin.">
+      <img src="https://e.top4top.io/p_3584qr5yo0.jpg" alt="MuridUnband2Bulan">
+      <div class="product-info">
+        <h3>MURID UNBAND WA 2 BULAN</h3>
+        <div class="price">𝗥𝗽𝟮𝟱.𝟬𝟬𝟬</div>
+        <button class="btn detail-btn">Detail Produk</button>
+        <button class="btn btn-secondary buy-btn">Pesan Sekarang</button>
+      </div>
+    </div>
+    <div class="product" data-name="MURID UNBAND WA 3 BULAN" data-price="30000" data-img="https://e.top4top.io/p_3584qr5yo0.jpg" data-desc="Murid unbanned WhatsApp dengan akses waktu 3 bulan, Full pengajaran cara unbanned WhatsApp dari mulai opsi spam sampai permanent dengan pengajaran berbentuk video dan penjelasan lengkap, Jika ingin melihat semua keuntungan dari murid unband bisa langsung minta ke Admin.">
+      <img src="https://e.top4top.io/p_3584qr5yo0.jpg" alt="MuridUnband3Bulan">
+      <div class="product-info">
+        <h3>MURID UNBAND WA 3 BULAN</h3>
+        <div class="price">𝗥𝗽𝟯𝟬.𝟬𝟬𝟬</div>
+        <button class="btn detail-btn">Detail Produk</button>
+        <button class="btn btn-secondary buy-btn">Pesan Sekarang</button>
+      </div>
+    </div>
+    <div class="product" data-name="MURID UNBAND WA PERMANENT" data-price="40000" data-img="https://e.top4top.io/p_3584qr5yo0.jpg" data-desc="Murid unbanned WhatsApp dengan akses PERMANENT, Full pengajaran cara unbanned WhatsApp dari mulai opsi spam sampai permanent dengan pengajaran berbentuk video dan penjelasan lengkap, Jika ingin melihat semua keuntungan dari murid unband bisa langsung minta ke Admin.">
+      <img src="https://e.top4top.io/p_3584qr5yo0.jpg" alt="MuridUnbandPermanent">
+      <div class="product-info">
+        <h3>MURID UNBAND WA PERMANENT</h3>
+        <div class="price">𝗥𝗽𝟰𝟬.𝟬𝟬𝟬</div>
+        <button class="btn detail-btn">Detail Produk</button>
+        <button class="btn btn-secondary buy-btn">Pesan Sekarang</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Produk2 -->
+  <h2>LIST NOMOR KOSONG INDONESIA</h2>
+  <div class="marketplace" id="marketplace1">
+    <div class="product" data-name="NOMOR KOSONG VIA WHATSAPP" data-price="10000" data-img="https://e.top4top.io/p_3584910ds0.jpg" data-desc="Dapatkan segera nomor kosong indonesia via WHATSAPP tanpa menggunakan kartu SIM dengan harga terjangkau keamanan privasi terjamin dan sudah bebas verifikasi kode OTP tanpa batas.">
+      <img src="https://e.top4top.io/p_3584910ds0.jpg" alt="NomorKosongWhatsApp">
+      <div class="product-info">
+        <h3>NOMOR KOSONG VIA WHATSAPP</h3>
+        <div class="price">𝗥𝗽𝟭𝟬.𝟬𝟬𝟬</div>
+        <button class="btn detail-btn">Detail Produk</button>
+        <button class="btn btn-secondary buy-btn">Pesan Sekarang</button>
+      </div>
+    </div>
+    <div class="product" data-name="NOMOR KOSONG VIA TELEGRAM" data-price="10000" data-img="https://f.top4top.io/p_3584dpbgj1.jpg" data-desc="Dapatkan segera nomor kosong indonesia via TELEGRAM tanpa menggunakan kartu SIM dengan harga terjangkau keamanan privasi terjamin dan sudah bebas verifikasi kode OTP tanpa batas.">
+      <img src="https://f.top4top.io/p_3584dpbgj1.jpg" alt="NomorKosongTelegram">
+      <div class="product-info">
+        <h3>NOMOR KOSONG VIA TELEGRAM</h3>
+        <div class="price">𝗥𝗽𝟭𝟬.𝟬𝟬𝟬</div>
+        <button class="btn detail-btn">Detail Produk</button>
+        <button class="btn btn-secondary buy-btn">Pesan Sekarang</button>
+      </div>
+    </div>
+    <div class="product" data-name="NOMOR KOSONG VIA TWITTER" data-price="10000" data-img="https://g.top4top.io/p_35847ypaf2.jpg" data-desc="Dapatkan segera nomor kosong indonesia via TWITTER tanpa menggunakan kartu SIM dengan harga terjangkau keamanan privasi terjamin dan sudah bebas verifikasi kode OTP tanpa batas.">
+      <img src="https://g.top4top.io/p_35847ypaf2.jpg" alt="NomorKosongTwitter">
+      <div class="product-info">
+        <h3>NOMOR KOSONG VIA TWITTER</h3>
+        <div class="price">𝗥𝗽𝟭𝟬.𝟬𝟬𝟬</div>
+        <button class="btn detail-btn">Detail Produk</button>
+        <button class="btn btn-secondary buy-btn">Pesan Sekarang</button>
+      </div>
+    </div>
+    <div class="product" data-name="NOMOR KOSONG VIA FACEBOOK" data-price="10000" data-img="https://h.top4top.io/p_3584skoo73.jpg" data-desc="Dapatkan segera nomor kosong indonesia via FACEBOOK tanpa menggunakan kartu SIM dengan harga terjangkau keamanan privasi terjamin dan sudah bebas verifikasi kode OTP tanpa batas.">
+      <img src="https://h.top4top.io/p_3584skoo73.jpg" alt="NomorKosongFacebook">
+      <div class="product-info">
+        <h3>NOMOR KOSONG VIA FACEBOOK</h3>
+        <div class="price">𝗥𝗽𝟭𝟬.𝟬𝟬𝟬</div>
+        <button class="btn detail-btn">Detail Produk</button>
+        <button class="btn btn-secondary buy-btn">Pesan Sekarang</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Produk3 -->
+  <h2>LIST APLIKASI BUG WHATSAPP</h2>
+  <div class="marketplace" id="marketplace1">
+    <div class="product" data-name="APK BUG WA XCVT CRASHER" data-price="25000" data-img="https://h.top4top.io/p_3584v8t7j1.jpg" data-desc="">
+      <img src="https://h.top4top.io/p_3584v8t7j1.jpg" alt="XcvtCrasher">
+      <div class="product-info">
+        <h3>APK BUG WA AKSES 1 BULAN</h3>
+        <div class="price">𝗥𝗽𝟮𝟱.𝟬𝟬𝟬</div>
+        <button class="btn detail-btn">Lihat Foto</button>
+        <button class="btn btn-secondary buy-btn">Pesan Sekarang</button>
+      </div>
+    </div>
+    <div class="product" data-name="APK BUG WA XCVT CRASHER" data-price="30000" data-img="https://h.top4top.io/p_3584v8t7j1.jpg" data-desc="">
+      <img src="https://h.top4top.io/p_3584v8t7j1.jpg" alt="XcvtCrasher">
+      <div class="product-info">
+        <h3>APK BUG WA AKSES 2 BULAN</h3>
+        <div class="price">𝗥𝗽𝟯𝟬.𝟬𝟬𝟬</div>
+        <button class="btn detail-btn">Lihat Foto</button>
+        <button class="btn btn-secondary buy-btn">Pesan Sekarang</button>
+      </div>
+    </div>
+    <div class="product" data-name="APK BUG WA XCVT CRASHER" data-price="40000" data-img="https://h.top4top.io/p_3584v8t7j1.jpg" data-desc="">
+      <img src="https://h.top4top.io/p_3584v8t7j1.jpg" alt="XcvtCrasher">
+      <div class="product-info">
+        <h3>APK BUG WA AKSES 3 BULAN</h3>
+        <div class="price">𝗥𝗽𝟰𝟬.𝟬𝟬𝟬</div>
+        <button class="btn detail-btn">Lihat Foto</button>
+        <button class="btn btn-secondary buy-btn">Pesan Sekarang</button>
+      </div>
+    </div>
+    <div class="product" data-name="APK BUG WA XCVT CRASHER" data-price="50000" data-img="https://h.top4top.io/p_3584v8t7j1.jpg" data-desc="">
+      <img src="https://h.top4top.io/p_3584v8t7j1.jpg" alt="XcvtCrasher">
+      <div class="product-info">
+        <h3>APK BUG WA AKSES PERMANEN</h3>
+        <div class="price">𝗥𝗽𝟱𝟬.𝟬𝟬𝟬</div>
+        <button class="btn detail-btn">Lihat Foto</button>
+        <button class="btn btn-secondary buy-btn">Pesan Sekarang</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal -->
+  <div class="modal" id="productModal">
+    <div class="modal-content">
+      <span class="close-btn" id="closeModal">&times;</span>
+      <h2 id="modalName"></h2>
+      <img id="modalImg" src="" alt="">
+      <!-- Mode Detail -->
+      <div id="detailSection"></div>
+      <!-- Mode Beli -->
+      <div id="buySection">
+        <input type="text" id="receiverName" placeholder="Masukkan Nama Penerima">
+        <div class="quantity-control">
+          <button id="minusBtn">-</button>
+          <span id="quantity">1</span>
+          <button id="plusBtn">+</button>
+        </div>
+        <div class="coupon-area">
+          <input type="text" id="couponCode" placeholder="Kode Kupon (Opsional)">
+          <button id="applyCoupon" class="btn">Gunakan</button>
+        </div>
+        <div class="price-info">
+          <p>Harga Satuan : <b id="modalPrice"></b></p>
+          <p>Jumlah Item : <b id="itemCount">1</b></p>
+          <p>Subtotal : <b id="subtotalPrice"></b></p>
+          <p style="font-size:16px;">Total Pembayaran : <b id="totalPrice" style="color:#0a7c2f;"></b></p>
+        </div>
+        <a href="#" id="buyNowBtn" class="wa-btn">Kirim Pesanan Sekarang</a>
+      </div>
+    </div>
+  </div>
+
+<script>
+  function dragScroll(containerId){const s=document.getElementById(containerId);let d=false,X,L;s.addEventListener('mousedown',e=>{d=true;X=e.pageX-s.offsetLeft;L=s.scrollLeft});s.addEventListener('mouseleave',()=>d=false);s.addEventListener('mouseup',()=>d=false);s.addEventListener('mousemove',e=>{if(!d)return;e.preventDefault();const x=e.pageX-s.offsetLeft;const w=(x-X)*1.5;s.scrollLeft=L-w})}
+  dragScroll('marketplace1');
+
+  const modal=document.getElementById('productModal'),
+        modalImg=document.getElementById('modalImg'),
+        modalName=document.getElementById('modalName'),
+        detailSection=document.getElementById('detailSection'),
+        buySection=document.getElementById('buySection'),
+        modalPrice=document.getElementById('modalPrice'),
+        subtotalPrice=document.getElementById('subtotalPrice'),
+        totalPriceEl=document.getElementById('totalPrice'),
+        itemCount=document.getElementById('itemCount'),
+        quantityEl=document.getElementById('quantity'),
+        receiverName=document.getElementById('receiverName'),
+        buyNowBtn=document.getElementById('buyNowBtn');
+  let currentPrice=0,currentQuantity=1,discount=0;
+
+  function openModal(product,mode){
+    currentPrice=parseInt(product.dataset.price);
+    currentQuantity=1;discount=0;
+    modalImg.src=product.dataset.img;
+    modalName.textContent=product.dataset.name;
+    detailSection.textContent=product.dataset.desc;
+    modalPrice.textContent="Rp "+currentPrice.toLocaleString();
+    quantityEl.textContent=currentQuantity;
+    updateTotal();
+    if(mode==="detail"){ 
+      detailSection.style.display="block";
+      buySection.style.display="none";
+    }else{ 
+      detailSection.style.display="none";
+      buySection.style.display="block";
+    }
+    modal.classList.add('show');
+  }
+
+  document.querySelectorAll('.detail-btn').forEach(btn=>{
+    btn.addEventListener('click',e=>{const p=e.target.closest('.product');openModal(p,"detail");});
+  });
+  document.querySelectorAll('.buy-btn').forEach(btn=>{
+    btn.addEventListener('click',e=>{const p=e.target.closest('.product');openModal(p,"buy");receiverName.focus();});
+  });
+
+  document.getElementById('plusBtn').addEventListener('click',()=>{currentQuantity++;quantityEl.textContent=currentQuantity;updateTotal()});
+  document.getElementById('minusBtn').addEventListener('click',()=>{if(currentQuantity>1){currentQuantity--;quantityEl.textContent=currentQuantity;updateTotal()}});
+  document.getElementById('applyCoupon').addEventListener('click',()=>{
+    const code=document.getElementById('couponCode').value.trim().toUpperCase();
+    if(code==="PanggOfficial270785"){discount=0.1;alert("Kupon Berhasil Diterapkan!! Diskon 10%")}else{discount=0;alert("Mohon Maaf Kupon Yang Anda Masukkan Tidak Valid!!")}
+    updateTotal();
+  });
+
+  function updateTotal(){
+    const subtotal=currentPrice*currentQuantity;
+    const total=subtotal-(subtotal*discount);
+    subtotalPrice.textContent="Rp "+subtotal.toLocaleString();
+    totalPriceEl.textContent="Rp "+total.toLocaleString();
+    itemCount.textContent=currentQuantity;
+  }
+
+  document.getElementById('closeModal').addEventListener('click',()=>modal.classList.remove('show'));
+  window.addEventListener('click',e=>{if(e.target===modal)modal.classList.remove('show')});
+
+  buyNowBtn.addEventListener('click',()=>{
+    const name=receiverName.value.trim();if(!name){alert("Masukkan nama penerima!");return;}
+    const productName=modalName.textContent;
+    const subtotal=currentPrice*currentQuantity;
+    const total=subtotal-(subtotal*discount);
+    const waText=`*👋 HALO BANG PANGG OFFICIAL*
+*SAYA INGIN ORDER MOHON DI PROSES SECEPATNYA YA!!*
+
+*BERIKUT PESANAN DARI SAYA🚀*
+━━━━━━━━━━━━━━━━━〣
+📦 *Produk :* ${productName}
+👤 *Nama Penerima :* ${name}
+🔢 *Jumlah Produk :* ${currentQuantity}
+💰 *Harga Satuan :* Rp ${currentPrice.toLocaleString()}
+💵 *Subtotal :* Rp ${subtotal.toLocaleString()}
+━━━━━━━━━━━━━━━━━〣
+
+💳 *Total Pembayaran :* Rp ${total.toLocaleString()}
+━━━━━━━━━━━━━━━━━〣`;
+    window.open(`https://wa.me/6282173284892?text=${encodeURIComponent(waText)}`,"_blank");
+  });
+</script>
+<audio id="bg-music" controls loop>
+        <source src="https://i.top4top.io/m_3584smrme0.mp3" type="audio/mpeg">
+    </audio>
+<!-- Footer -->
+<footer style="margin-top:30px; padding:15px; background:#e2e2e2; color:#4b4b4b; font-size:16px; border-top:2px solid #dcdcdc;">
+  &copy; 2025 PanggOfficial. All Rights Reserved.
+</footer>
+</body>
+</html>
